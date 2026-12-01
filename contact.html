@@ -1,122 +1,85 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="noindex,nofollow" name="robots" />
+    <meta content="Jim Castellvi — Business and Systems Analysis. Exploring people, processes, and practical solutions."
+        name="description" />
     <title>Contact | Jim Castellvi</title>
-    <link href="portfolio_alt.css" rel="stylesheet" />
+    <link href="assets/site.css" rel="stylesheet" />
+    <script defer="" src="assets/site.js"></script>
 </head>
 
-<body class="container" id="top">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <header>
-        <nav aria-label="Main navigation" class="navbar" id="table_of_contents">
-            <div class="navlink">
-                <a href="index.html">🏠︎ Home</a>
-                <a href="about.html">ִ×͜× About Me</a>
-                <a href="project.html">☕︎ Projects</a>
-                <a href="contact.html" class="active" aria-current="page">
-                    ☎ Contact
-                </a>
-            </div>
-        </nav>
+<body class="" id="top"><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a aria-label="Jim Castellvi, home" class="wordmark"
+            href="index.html">jc<span>↗︎</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a  href="about.html">About</a>
+            <a aria-current="page" href="contact.html" >Contact</a></nav>
     </header>
-
-    <main id="main-content">
-        <section class="hero">
-            <form action="https://formspree.io/f/mkjodgko" method="POST">
-                <div class="hero-text">
-                    <h1><span class="gradient-text">Contact</span> Me ✨</h1>
-
-                    <p>
-                        Have a question about my projects or an opportunity
-                        you'd like to discuss? Send me a message.
-                    </p>
-
-                    <div>
-                        <label for="first-name">First Name:</label>
-                        <input
-                            id="first-name"
-                            name="first_name"
-                            type="text"
-                            autocomplete="given-name"
-                            required
-                        />
-                    </div>
-
-                    <div>
-                        <label for="last-name">Last Name:</label>
-                        <input
-                            id="last-name"
-                            name="last_name"
-                            type="text"
-                            autocomplete="family-name"
-                            required
-                        />
-                    </div>
-
-                    <div>
-                        <label for="email" style="margin-left: 40px;">
-                            Email:
-                        </label>
-                        <input
-                            id="email"
-                            name="email"
-                            type="email"
-                            autocomplete="email"
-                            required
-                        />
-                    </div>
-
-                    <div>
-                        <label for="subject" style="margin-left: 26px;">
-                            Subject:
-                        </label>
-                        <input
-                            id="subject"
-                            name="subject"
-                            type="text"
-                            required
-                        />
-                    </div>
-
-                    <div>
-                        <label for="message">Message:</label>
-                    </div>
-
-                    <textarea
-                        id="message"
-                        name="message"
-                        cols="40"
-                        rows="5"
-                        placeholder="What would you like to discuss?"
-                        required
-                    ></textarea>
-
-                    <div>
-                        <input
-                            class="btn"
-                            type="submit"
-                            value="Send Message"
-                        />
-                    </div>
-                </div>
-            </form>
-
+    <main id="main">
+        <section class="contact-page">
             <div>
-                <img
-                    src="webtech_img/Moonlit City Lo-Fi Focus.png"
-                    alt="Purple Moonlit City"
-                    class="hover-tilt hero-photo"
-                />
+                <p class="eyebrow">Contact</p>
+                <h1>Let’s talk about<br /><span class="gradient-text">what comes next.</span></h1>
+                <p class="lead">Have a question about my work or an opportunity in Business or Systems Analysis? I’d
+                    like to hear about it.</p><a class="email-link"
+                    href="mailto:JimCastellvi@gmail.com">JimCastellvi@gmail.com ↗︎</a>
+                <p>Hicksville, New York · Expected graduation May 2027</p>
+                <div class="actions"><a class="button primary" href="mailto:JimCastellvi@gmail.com">Write an email ↗︎</a></div>
+                <p class="small">The email link opens your email application.</p>
+                <details class="contact-form-detail">
+                    <summary>Prefer a contact form?</summary>
+                    <p>This optional form uses the existing Formspree service and requires an internet connection.
+                        Choose Send Message to submit your details.</p>
+                    <form action="https://formspree.io/f/mkjodgko" class="contact-form" method="POST">
+                        <div class="hero-text">
+                            <div>
+                                <label for="first-name">First Name:</label>
+                                <input autocomplete="given-name" id="first-name" name="first_name" required=""
+                                    type="text" />
+                            </div>
+                            <div>
+                                <label for="last-name">Last Name:</label>
+                                <input autocomplete="family-name" id="last-name" name="last_name" required=""
+                                    type="text" />
+                            </div>
+                            <div>
+                                <label for="email">
+                                    Email:
+                                </label>
+                                <input autocomplete="email" id="email" name="email" required="" type="email" />
+                            </div>
+                            <div>
+                                <label for="subject">
+                                    Subject:
+                                </label>
+                                <input id="subject" name="subject" required="" type="text" />
+                            </div>
+                            <div>
+                                <label for="message">Message:</label>
+                            </div>
+                            <textarea cols="40" id="message" name="message"
+                                placeholder="What would you like to discuss?" required="" rows="5"></textarea>
+                            <div>
+                                <input class="btn" type="submit" value="Send Message" />
+                            </div>
+                        </div>
+                    </form>
+                </details>
             </div>
+            <div class="contact-art"><img alt="Illustrated purple moonlit city viewed from a window" class=""
+                    loading="lazy" src="assets/images/Moonlit City Lo-Fi Focus.png" />
+                    <span>Thank you for your time!</span></div>
         </section>
     </main>
-
-    <footer>
-        <p>© Jim Castellvi 2026</p>
+    <footer class="site-footer"><a class="wordmark" href="index.html">jc<span>↗︎</span></a>
+        <p>I like finding the step everyone’s learned to work around.</p><span>© 2026 Jim Castellvi</span><a href="#top">Back to top
+            ↑</a>
     </footer>
 </body>
 

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="noindex,nofollow" name="robots" />
+    <meta content="Jim Castellvi — Business and Systems Analysis. Exploring people, processes, and practical solutions."
+        name="description" />
+    <title>Journal database | Jim Castellvi</title>
+    <link href="assets/site.css" rel="stylesheet" />
+    <script defer="" src="assets/site.js"></script>
+</head>
+
+<body class="" id="top"><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a aria-label="Jim Castellvi, home" class="wordmark"
+            href="index.html">jc<span>↗︎</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a></nav>
+    </header>
+    <main id="main">
+        <div class="breadcrumbs"><a href="project.html">← All work</a><span>/</span><span>Journal database</span></div>
+        <section class="case-hero">
+            <p class="eyebrow">03 / Technical foundations · Team course project</p>
+            <h1>Give a manuscript<br />a place in the <em>system.</em></h1>
+            <p class="case-lead">Modeling submission, review, decisions, and publication in MySQL.</p>
+            <p class="measure">Eric Benz and I co-designed and implemented a 16-table database, translating 30 business
+                rules into an EER model, a relational schema, and integrity constraints.</p>
+            <dl class="meta-grid">
+                <div>
+                    <dt>Contribution</dt>
+                    <dd>Co-design and implementation with Eric Benz. Team deliverables; individual table/query ownership
+                        is not separately documented.</dd>
+                </div>
+                <div>
+                    <dt>Tools &amp; scope</dt>
+                    <dd>MySQL · DBeaver · Lucidchart · Course project</dd>
+                </div>
+                <div>
+                    <dt>Evidence</dt>
+                    <dd>16 tables · 30 business rules · 10 queries. No production deployment claimed.</dd>
+                </div>
+            </dl>
+        </section>
+        <section class="split-section">
+            <div>
+                <p class="eyebrow">The information problem</p>
+                <h2>One manuscript.<br />Several relationships.</h2>
+            </div>
+            <div>
+                <p>A journal needs to keep submissions, authors, reviewer evaluations, decisions, revisions, and
+                    publication schedules connected. A relational design gives each part a defined record and makes the
+                    connections explicit.</p>
+                <p>The project’s task was to turn the rules of that lifecycle into a structure that can be queried and
+                    checked.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Explore / original project artifact</p>
+                <h2>Follow the relationships.</h2>
+                <p class="lead">The original EER diagram shows the model. Open it at full size to inspect the entities,
+                    keys, and relationships.</p>
+            </div>
+            <div class="erd-layout">
+                <figure><a
+                        aria-label="Open full-size image: Original 16-table Journal Manuscript Review Database EER diagram"
+                        class="image-link" href="assets/images/DBMS_ERD.png" rel="noopener" target="_blank"><img
+                            alt="Original 16-table Journal Manuscript Review Database EER diagram" class=""
+                            loading="lazy" src="assets/images/DBMS_ERD.png" /></a>
+                    <figcaption>Original team course-project diagram <span>↗︎ Open full size</span></figcaption>
+                </figure>
+                <div>
+                    <ol class="numbered-list">
+                        <li><b>Submission &amp; authorship</b><span>Record manuscripts and the people who author
+                                them.</span></li>
+                        <li><b>Review &amp; evaluation</b><span>Connect reviewer assignments with evaluations.</span>
+                        </li>
+                        <li><b>Decisions &amp; revisions</b><span>Preserve each manuscript’s progress.</span></li>
+                        <li><b>Publication</b><span>Schedule accepted manuscripts.</span></li>
+                    </ol><a class="button"
+                        href="https://1drv.ms/b/c/b7171ae9bdc7a3ea/IQCP2Q1eQIkNT5rb94GFnc9rAYT7a90A7AcmN8Ee70Mk4Pc?e=AXqevd"
+                        rel="noopener" target="_blank">View original project document ↗︎</a>
+                    <p class="small">External OneDrive document; access depends on its sharing settings.</p>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Technical foundation</p>
+                <h2>From a business rule<br />to a queryable structure.</h2>
+                <p class="lead">The database project connects process reasoning with the technical decisions that make
+                    information dependable.</p>
+            </div>
+            <div class="three-grid">
+                <article class="panel">
+                    <h3>Model the relationships.</h3>
+                    <p>Use entities, primary keys, foreign keys, and integrity constraints to represent the business
+                        rules.</p>
+                </article>
+                <article class="panel">
+                    <h3>Ask across records.</h3>
+                    <p>The team’s 10 SQL queries demonstrate joins, subqueries, UNION, and aggregation.</p>
+                </article>
+                <article class="panel">
+                    <h3>Learn the vocabulary.</h3>
+                    <p>Connect the practical idea of linked records with formal relational modeling and SQL.</p>
+                </article>
+            </div>
+            <details>
+                <summary>Scope and available evidence</summary>
+                <p>This is a course project, with shared credit for the model and implementation. The supplied portfolio
+                    provides the ERD and project description; the external project document is retained as further
+                    evidence. SQL source files were not part of the supplied ZIP, so no query execution or
+                    production-performance claim is made here.</p>
+            </details>
+        </section>
+        <div class="next-project"><span>Back to operational systems</span><a href="supply-hub.html">Supply Hub →</a>
+        </div>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="index.html">jc<span>↗︎</span></a>
+        <p>I like finding the step everyone’s learned to work around.</p><span>© 2026 Jim Castellvi</span><a href="#top">Back to top
+            ↑</a>
+    </footer>
+</body>
+
+</html>
