@@ -18,6 +18,7 @@
             href="index.html">jc<span>↗︎</span></a>
         <nav aria-label="Main navigation">
             <a aria-current="page" href="index.html">Home</a>
+            <a href="project.html">Project</a>
             <a  href="about.html">About</a>
             <a href="contact.html">Contact</a></nav>
     </header>
@@ -31,7 +32,7 @@
                     Morrison Mentors, that meant building the supply hub to help staff request, track, and fulfill
                     classroom supplies. At SUNY Old Westbury, it meant turning three years of graduate survey responses
                     into a report on students’ plans and how they found work.</p>
-                <div class="actions"><a class="button primary" href="#work">Explore my work ↓</a><a class="text-link"
+                <div class="actions"><a class="button primary" href="project.html">Explore my work ↗︎</a><a class="text-link"
                         href="about.html">A little about me ↗︎</a></div>
             </div>
             <div class="portrait-stage"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span
@@ -41,70 +42,34 @@
                 <div class="portrait-note"><span>Always asking</span><b>“How could this work better?”</b></div>
             </div>
         </section>
-        <section class="section" id="work">
-            <div class="section-heading">
-                <p class="eyebrow">Selected work</p>
-                <h2>Different problems.<br />One curious approach.</h2>
-                <p class="lead">Here’s what I worked on, what I learned, and what I’d do differently.</p>
+        <section class="home-highlights" id="work" aria-labelledby="highlights-title">
+            <div class="highlight-heading">
+                <h2 id="highlights-title">Project <span class="gradient-text">highlights</span></h2>
+                <a class="text-link" href="project.html">View all projects</a>
             </div>
-            <div class="work-grid">
-                <article class="work-card"><a aria-label="Explore Supply Hub" class="card-visual supply-visual"
-                        href="supply-hub.html">
-                        <div class="mini-browser">
-                            <div class="browser-top"><i></i><i></i><i></i><span>Supply Hub / workflow overview</span>
-                            </div>
-                            <div class="mini-app"><span class="app-label">MORRISON MENTORS</span>
-                                <h3>Less chasing.<br />Clearer handoffs.</h3>
-                                <div class="mini-tile"><span>01</span> Standardize the request <b>↗︎</b></div>
-                                <div class="mini-tile"><span>02</span> Verify &amp; fulfill <b>↗︎</b></div>
-                            </div>
-                        </div><span class="visual-note">Excel idea → Power Platform</span>
+            <ul class="highlight-grid" role="list">
+                <li>
+                    <a class="highlight-card highlight-workflow" href="supply-hub.html" aria-labelledby="highlight-supply">
+                        <h3 id="highlight-supply">Supply Hub</h3>
+                        <p class="highlight-result">Request to fulfillment</p>
+                        <p>Built a prototype to help staff track classroom supplies from request through packing.</p>
                     </a>
-                    <div class="card-copy">
-                        <div class="card-top">
-                            <p class="eyebrow">01 / Process &amp; systems</p><span class="status">Pilot</span>
-                        </div>
-                        <h3><a href="supply-hub.html"><span class="card-name">Supply Hub</span><span
-                                    class="card-arrow">↗︎</span></a></h3>
-                        <p>A classroom calculator revealed a bigger problem: getting the right supplies through the
-                            right hands.</p>
-                        <p class="contribution"><b>My work</b> Discovery, workflows, prototype &amp; testing</p><a
-                            class="text-link" href="supply-hub.html">Follow the evolution <span>→</span></a>
-                    </div>
-                </article>
-                <article class="work-card"><a aria-label="Explore Graduate Outcomes private preview"
-                        class="card-visual research-visual" href="graduate-outcomes.html">
-                        <div class="paper-preview"><span class="paper-eyebrow">FIELD NOTES / RESEARCH &amp;
-                                REPORTING</span>
-                            <h3>What does the<br />evidence actually<br /><em>tell us?</em></h3>
-                            <div class="paper-line"></div>
-                            <p>Question → Population → Interpretation</p><span class="paper-stamp">Graduate
-                                Outcomes</span>
-                        </div><span class="visual-note">Private case study · Approval pending</span>
+                </li>
+                <li>
+                    <a class="highlight-card highlight-research" href="graduate-outcomes.html" aria-labelledby="highlight-graduates">
+                        <h3 id="highlight-graduates">Graduate Outcomes</h3>
+                        <p class="highlight-result">Who counts?</p>
+                        <p>Checked which survey responses could answer each question before interpreting the numbers.</p>
                     </a>
-                    <div class="card-copy">
-                        <div class="card-top">
-                            <p class="eyebrow">02 / Evidence &amp; information</p>
-                            <span class="status green">Internal Working Paper</span>
-                        </div>
-                        <h3><a href="graduate-outcomes.html"><span class="card-name">Graduate Outcomes</span><span
-                                    class="card-arrow">↗︎</span></a></h3>
-                        <p>Turning complex survey data into a readable investigation of graduate pathways and career
-                            support.</p>
-                        <p class="contribution"><b>My work</b> Power BI exploration, validation &amp; narrative</p><a
-                            class="text-link" href="graduate-outcomes.html">Explore the investigation <span>→</span></a>
-                    </div>
-                </article>
-            </div>
-            <article class="foundation-card">
-                <div aria-hidden="true" class="db-mark">↳<span>SQL</span></div>
-                <div>
-                    <p class="eyebrow">03 / Technical foundations · Team course project</p>
-                    <h3><a href="journal-database.html">Journal Manuscript Review Database</a></h3>
-                    <p>Translating a manuscript lifecycle into business rules, relationships, and a 16-table MySQL
-                        database.</p>
-                </div><a class="button" href="journal-database.html">View project ↗︎</a>
-            </article>
+                </li>
+                <li>
+                    <a class="highlight-card highlight-database" href="journal-database.html" aria-labelledby="highlight-journal">
+                        <h3 id="highlight-journal">Journal Manuscript Review Database</h3>
+                        <p class="highlight-result">16 MySQL tables</p>
+                        <p>Co-designed a database to track manuscripts through submission, review, and publication.</p>
+                    </a>
+                </li>
+            </ul>
         </section>
         <section class="approach-section" id="approach">
             <div class="section-heading">
@@ -153,8 +118,7 @@
                 <h2>Good questions lead<br />to useful work.</h2>
                 <p>I’m pursuing Business Analyst and Business Systems roles.</p>
             </div>
-            <div class="actions"><a class="button primary" href="contact.html">Get in touch ↗︎</a><a class="button"
-                    href="Jim_Castellvi_Resume.pdf">View résumé</a></div>
+            <div class="actions"><a class="button primary" href="contact.html">Get in touch ↗︎</a></div>
         </section>
     </main>
     <footer class="site-footer"><a class="wordmark" href="index.html">jc<span>↗︎</span></a>
