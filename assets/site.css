@@ -321,7 +321,7 @@ main,
     --highlight-tint: #eae2fa;
 }
 
-.highlight-database {
+.highlight-grimvale {
     --highlight-tint: #dcefe9;
 }
 
@@ -802,6 +802,10 @@ main,
     font-size: 13px;
     color: var(--muted);
     margin: 0
+}
+
+.foundation-card p.contribution {
+    margin-top: 8px
 }
 
 .foundation-card .button {
@@ -1383,6 +1387,85 @@ figcaption span {
     display: block;
     margin-top: 4px;
     color: var(--blue)
+}
+
+.grimvale-figure {
+    max-width: 860px
+}
+
+.grimvale-capture {
+    margin-top: 28px
+}
+
+.grimvale-figure img {
+    display: block;
+    width: 100%;
+    height: auto
+}
+
+.grimvale-figure figcaption {
+    font-size: 14px
+}
+
+.grimvale-figure figcaption a {
+    display: inline-block;
+    margin-left: .35em
+}
+
+.grimvale-replay {
+    margin-bottom: 24px
+}
+
+.replay-state {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    padding: 14px 0;
+    margin: 18px 0;
+    border-block: 1px solid var(--line)
+}
+
+.replay-state dt {
+    color: var(--muted);
+    font-size: 13px
+}
+
+.replay-state dd {
+    margin: 0;
+    font-weight: 650
+}
+
+.replay-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px
+}
+
+.replay-actions .button {
+    text-align: center
+}
+
+.replay-actions .button:disabled {
+    color: var(--muted);
+    background: var(--canvas);
+    transform: none
+}
+
+.grimvale-replay .replay-feedback {
+    margin-top: 16px;
+    padding: 10px 14px;
+    border-left: 3px solid var(--blue);
+    border-radius: 0 8px 8px 0;
+    background: var(--canvas);
+    color: var(--ink)
+}
+
+@media (max-width: 480px) {
+    .replay-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px
+    }
 }
 
 .image-link {
@@ -2111,12 +2194,12 @@ select {
     }
 
     .orbit {
-        width: 270px;
+        width: min(270px, 90%);
         height: 230px
     }
 
     .orbit-two {
-        width: 290px;
+        width: min(290px, 90%);
         height: 180px
     }
 
@@ -2404,7 +2487,7 @@ select {
         gap: 16px
     }
 
-    .foundation-card>div:nth-child(2) {
+    .foundation-card>div:not(.db-mark) {
         flex: 1;
         min-width: 170px
     }

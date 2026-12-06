@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="noindex,nofollow" name="robots" />
+    <meta content="How Jim Castellvi designed and tested the handoff from randomly generated dungeon encounters to combat in Grimvale."
+        name="description" />
+    <title>Grimvale | Jim Castellvi</title>
+    <link href="assets/site.css" rel="stylesheet" />
+    <script defer src="assets/site.js"></script>
+    <script defer src="assets/grimvale/replay.js"></script>
+</head>
+
+<body id="top"><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a aria-label="Jim Castellvi, home" class="wordmark"
+            href="index.html">jc<span>↗︎</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="project.html">Project</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a></nav>
+    </header>
+    <main id="main">
+        <div class="breadcrumbs"><a href="project.html">← All work</a><span>/</span><span>Grimvale</span></div>
+        <section class="case-hero">
+            <p class="eyebrow">03 / Systems design &amp; verification · Team course project</p>
+            <h1>Grimvale</h1>
+            <p class="case-lead">Grimvale is a Java roguelike. A run’s seed drives random picks for dungeon events
+                and combat encounters. I built the dungeon generator and connected the enemy rosters it rolls to
+                turn-based combat.</p>
+            <a class="text-link" id="grimvale-replay-jump" href="#grimvale-replay" hidden>Try the combat handoff ↓</a>
+            <dl class="meta-grid">
+                <div>
+                    <dt>My work</dt>
+                    <dd>Systems analysis, dungeon subsystem design and implementation, and integration testing</dd>
+                </div>
+                <div>
+                    <dt>Team</dt>
+                    <dd>Five-person team with contributions across project leadership, architecture, art and UI, and
+                        combat design</dd>
+                </div>
+                <div>
+                    <dt>Tools &amp; scope</dt>
+                    <dd>Java and LibGDX alpha for an object-oriented software engineering course</dd>
+                </div>
+            </dl>
+            <figure class="panel grimvale-figure grimvale-capture">
+                <img src="assets/grimvale/combat-screenshot.png" width="952" height="568"
+                    alt="Grimvale combat screen showing the player's turn against a Skeleton and a Frost Golem, with each enemy's health, shields, and weakness." />
+                <figcaption>Regular fights can roll one enemy or a pair. Here, a Skeleton and a Frost Golem share
+                    the same encounter.</figcaption>
+            </figure>
+        </section>
+        <section class="split-section">
+            <div>
+                <h2>Keep the choices.<br />Simplify the <em>route.</em></h2>
+            </div>
+            <div>
+                <p>I tracked team decisions and open requirements as we worked out what exploration should offer.
+                    I questioned how much backtracking would add for the time it would take to build. Jared and I
+                    agreed on forward-only progression.</p>
+                <p>Short traversal events gave players risks to weigh. I gave 22 choices adjustable odds for
+                    favorable and unfavorable outcomes. A choice that costs a potion spends it either way.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="section-heading">
+                <h2>Give each fight its own state.</h2>
+                <p class="lead">The generator uses the run’s history to limit repeat encounters and rolls stats from
+                    enemy templates. Each enemy type keeps its rolled weakness and element until a boss victory, so
+                    players can use what they learned in earlier fights. The controller hands combat the roster for
+                    the current fight and accepts a result for that fight once.</p>
+            </div>
+            <figure class="panel grimvale-figure">
+                <img src="assets/grimvale/dungeon-class-diagram.png" width="1347" height="880" loading="lazy"
+                    alt="UML diagram showing DungeonController tracking the active encounter and enemy roster with DungeonState and RNGManager." />
+                <figcaption>Dungeon class design from the team’s System Design Report.
+                    <a class="text-link" href="assets/grimvale/dungeon-class-diagram.png">Open full-size diagram ↗︎</a>
+                </figcaption>
+            </figure>
+        </section>
+        <section class="section">
+            <div class="section-heading">
+                <h2>Test what happens twice.</h2>
+                <p class="lead">I fixed the seed at 42 and repeated the same sequence of actions. That reproduced
+                    the same generated setup so I could test how the controller handled repeated requests.</p>
+            </div>
+            <section class="panel grimvale-replay" id="grimvale-replay" aria-labelledby="replay-title" tabindex="-1" hidden>
+                <h3 id="replay-title">Replay the seed-42 checks</h3>
+                <p>This browser replay starts after the hall encounter is complete. The next fight has opened with
+                    two enemies ready for combat.</p>
+                <dl class="replay-state">
+                    <div>
+                        <dt>Encounter</dt>
+                        <dd>Slime fight</dd>
+                    </div>
+                    <div>
+                        <dt>Roster</dt>
+                        <dd>2 enemies</dd>
+                    </div>
+                    <div>
+                        <dt>Fight status</dt>
+                        <dd id="replay-fight-status">Active</dd>
+                    </div>
+                </dl>
+                <div class="replay-actions">
+                    <button type="button" class="button" id="replay-roster">Request roster again</button>
+                    <button type="button" class="button" id="replay-stale">Send the hall result</button>
+                    <button type="button" class="button" id="replay-reward">Apply fight reward</button>
+                    <button type="button" class="button" id="replay-reset">Reset</button>
+                </div>
+                <p class="replay-feedback" id="replay-feedback" role="status">Choose an action to see how the controller
+                    responds.</p>
+            </section>
+            <div class="three-grid">
+                <article class="panel">
+                    <h3>Same roster reused</h3>
+                    <p>Asking for the current fight’s enemies again returned the same roster.</p>
+                </article>
+                <article class="panel">
+                    <h3>Late result blocked</h3>
+                    <p>The controller rejected a result from an earlier encounter.</p>
+                </article>
+                <article class="panel">
+                    <h3>Duplicate reward blocked</h3>
+                    <p>The controller blocked a second attempt to apply the fight’s reward.</p>
+                </article>
+            </div>
+            <p class="source-note">These outcomes come from the seed 42 console test in the packaged course alpha.</p>
+        </section>
+        <div class="next-project"><a href="project.html">← Back to projects</a></div>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="index.html">jc<span>↗︎</span></a>
+        <p>I like finding the step everyone’s learned to work around.</p><span>© 2026 Jim Castellvi</span><a href="#top">Back to top
+            ↑</a>
+    </footer>
+</body>
+
+</html>
