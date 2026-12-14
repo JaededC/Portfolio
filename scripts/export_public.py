@@ -15,12 +15,16 @@ DEST.mkdir()
 (DEST/'assets/images').mkdir(parents=True)
 for name in ['index.html','project.html','about.html','contact.html','supply-hub.html','grimvale.html','journal-database.html']:
     shutil.copy2(ROOT/name,DEST/name)
-resume = ROOT/'Jim_Castellvi_Resume.pdf'
-if resume.is_file():
-    shutil.copy2(resume, DEST/resume.name)
-else:
-    print(f'{resume.name} is absent from the checkout; candidate has no resume PDF.')
-for name in ['site.css','site.js','supply-hub.js']:
+shutil.copy2(ROOT/'Jim_Castellvi_Resume.pdf', DEST/'Jim_Castellvi_Resume.pdf')
+documents = Path('assets/supply-hub-documents')
+(DEST/documents).mkdir()
+for name in [
+    'supply-hub-user-manual.pdf', 'problem-statement.pdf', 'stakeholder-analysis.pdf',
+    'as-is-supply-fulfillment.pdf', 'as-is-process-model.pdf', 'requirements-document.pdf',
+    'to-be-process-document.pdf', 'to-be-process-model.pdf', 'gap-analysis.pdf',
+]:
+    shutil.copy2(ROOT/documents/name, DEST/documents/name)
+for name in ['site.css','site.js','supply-hub.js','resume-download.js']:
     shutil.copy2(ROOT/'assets'/name,DEST/'assets'/name)
 for name in ['1788324295054.jpg','DBMS_ERD.png','mm_moblie.png','MM_feedback.png','Moonlit City Lo-Fi Focus.png','MM_email.png','MM_to_be.png','MM_Request.png','MM_desktop.png','MM_Priority_dash.png','MM_As_is.png','MM_fulfilment.png','MM_email_closure.png','MM_calc.png','supply-calculator-original.png']:
     shutil.copy2(ROOT/'assets/images'/name,DEST/'assets/images'/name)
@@ -50,7 +54,7 @@ for name in ['index.html','project.html']:
 
 Open index.html locally. This folder was produced using an allowlist. The real Graduate Outcomes narrative, aggregates, screenshots, private scripts, and private verification documents were omitted. The research page is an explicitly synthetic teaching example.
 
-Before publishing, review remaining Supply Hub screenshots and external evidence links for staff/student names, contact information, organizational permission, and sharing access. Review personal contact details in the existing résumé. This candidate does not grant institutional or organizational permission. Nothing was deployed.
+Before publishing, review the Supply Hub screenshots and downloadable PDFs for staff/student names, contact information, and organizational permission. Review personal contact details in the downloadable résumé. This candidate does not grant institutional or organizational permission. Nothing was deployed.
 ''', encoding='utf-8')
 # Guard against accidental inclusion of institutional aggregate scripts/assets.
 assert not (DEST/'assets/graduate-study.js').exists()

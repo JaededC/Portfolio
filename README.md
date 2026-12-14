@@ -52,6 +52,8 @@ No build step or dependencies are required.
 2. Keep the HTML files, CSS file, and `webtech_img` folder in their original structure.
 3. Open `index.html` in a browser.
 
+Home and Contact offer the résumé as a PDF download. After replacing `Jim_Castellvi_Resume.pdf`, run `python3 scripts/build_resume_download.py` to refresh the copy used by the offline preview. Supply Hub links to the project PDFs in `assets/supply-hub-documents/`.
+
 **Note:** `About.html` uses a capital `A`, so preserve the filename when linking between pages.
 
 ## Inspiration & Acknowledgments

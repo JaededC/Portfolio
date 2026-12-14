@@ -7,3 +7,10 @@ document.querySelectorAll('[role="tablist"]').forEach(list => {
 });
 // Preserve useful inbound links to the previous single projects page.
 if (location.pathname.endsWith('project.html')) { const map = { '#supplyHub': 'supply-hub.html', '#graduate-outcomes': 'graduate-outcomes.html', '#journalDBSM': 'journal-database.html' }; if (map[location.hash]) location.replace(map[location.hash]); }
+
+// Chrome treats local PDF files as separate origins when opening the HTML directly.
+if (location.protocol === 'file:' && document.querySelector('a[download][href="Jim_Castellvi_Resume.pdf"]')) {
+    const script = document.createElement('script');
+    script.src = 'assets/resume-download.js';
+    document.head.append(script);
+}

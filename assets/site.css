@@ -1627,6 +1627,29 @@ th {
     font-weight: 650
 }
 
+.document-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+
+.document-grid .panel {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start
+}
+
+.document-grid .small {
+    font-size: 13px
+}
+
+.document-grid .text-link {
+    margin-top: auto;
+    padding: 10px 0;
+    text-decoration: underline;
+    text-underline-offset: .2em
+}
+
 .step-number {
     display: block;
     margin-bottom: 22px
